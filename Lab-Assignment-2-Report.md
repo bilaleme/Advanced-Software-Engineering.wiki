@@ -1,6 +1,6 @@
 # Login Page
 
-![](https://github.com/bilaleme/Advanced-Software-Engineering/blob/master/Lab%20Assignment%202/documentation/2.PNG?raw=true)
+https://github.com/bilaleme/Advanced-Software-Engineering/blob/master/Lab%20Assignment%202/documentation/2.jpg?raw=true
 
 # Register
 
@@ -8,12 +8,12 @@
 
 # Home Page
 
-![](https://github.com/bilaleme/Advanced-Software-Engineering/blob/master/Lab%20Assignment%202/documentation/1.jpg?raw=true)
+https://github.com/bilaleme/Advanced-Software-Engineering/blob/master/Lab%20Assignment%202/documentation/1.jpg?raw=true
 
 #Local Storage
 
-![](https://github.com/bilaleme/Advanced-Software-Engineering/blob/master/Lab%20Assignment%202/documentation/5.PNG?raw=true)
+https://github.com/bilaleme/Advanced-Software-Engineering/blob/master/Lab%20Assignment%202/documentation/5.jpg?raw=true
 
 # JS Lint Simulation
 
-![](https://github.com/bilaleme/Advanced-Software-Engineering/blob/master/Lab%20Assignment%202/documentation/4.PNG?raw=true)
+https://github.com/bilaleme/Advanced-Software-Engineering/blob/master/Lab%20Assignment%202/documentation/4.jpg?raw=true
