@@ -8,7 +8,7 @@
 
 # Home Page
 
-![](https://github.com/bilaleme/Advanced-Software-Engineering/blob/master/Lab%20Assignment%202/documentation/1.PNG?raw=true)
+![](https://github.com/bilaleme/Advanced-Software-Engineering/blob/master/Lab%20Assignment%202/documentation/1.jpg?raw=true)
 
 #Local Storage
 
