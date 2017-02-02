@@ -1,3 +1,17 @@
+# WireFrames
+
+![](https://github.com/bilaleme/Advanced-Software-Engineering/blob/master/Lab%20Assignment%202/documentation/6.PNG?raw=true)
+
+<br>
+
+![](https://github.com/bilaleme/Advanced-Software-Engineering/blob/master/Lab%20Assignment%202/documentation/7.PNG?raw=true)
+
+<br>
+
+![](https://github.com/bilaleme/Advanced-Software-Engineering/blob/master/Lab%20Assignment%202/documentation/8.PNG?raw=true)
+
+<br>
+
 # Login Page
 
 ![](https://github.com/bilaleme/Advanced-Software-Engineering/blob/master/Lab%20Assignment%202/documentation/2.jpg?raw=true)
