@@ -4,7 +4,7 @@
 
 # Register
 
-![](https://github.com/bilaleme/Advanced-Software-Engineering/blob/master/Lab%20Assignment%202/documentation/3.PNG?raw=true)
+![](https://github.com/bilaleme/Advanced-Software-Engineering/blob/master/Lab%20Assignment%202/documentation/3.jpg?raw=true)
 
 # Home Page
 
