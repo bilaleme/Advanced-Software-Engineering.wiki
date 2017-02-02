@@ -1,3 +1,6 @@
+# Weather API URL used
+https://openweathermap.org/
+
 # WireFrames
 
 ![](https://github.com/bilaleme/Advanced-Software-Engineering/blob/master/Lab%20Assignment%202/documentation/6.PNG?raw=true)
