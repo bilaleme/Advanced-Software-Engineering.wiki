@@ -15,7 +15,7 @@ Facebook OAuth Authentication
 <br><br>
 # Screenshots
 ![](https://github.com/bilaleme/Advanced-Software-Engineering/blob/master/Lab%20Assignment%203/Documentation/1.PNG?raw=true)
-<br><br>
+<br><br><hr>
 ![](https://github.com/bilaleme/Advanced-Software-Engineering/blob/master/Lab%20Assignment%203/Documentation/2.PNG?raw=true)
-<br><br>
+<br><br><hr>
 ![](https://github.com/bilaleme/Advanced-Software-Engineering/blob/master/Lab%20Assignment%203/Documentation/3.PNG?raw=true)
