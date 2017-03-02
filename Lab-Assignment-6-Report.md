@@ -17,3 +17,5 @@ Decision Tree
 Accracy obtained = 12/25 = 0.48
  
 ![](https://github.com/bilaleme/Advanced-Software-Engineering/blob/master/Lab%20Assignment%206/Documentation/question%201%20screenshots/4.JPG?raw=true)
+
+# Question 2
