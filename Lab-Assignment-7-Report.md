@@ -24,3 +24,14 @@ The mashup of these two services gives us the detailed summary about the speech 
 
 
 ![](https://github.com/bilaleme/Advanced-Software-Engineering/blob/master/Lab%20Assignment%207/Documentation/pics/9.jpeg?raw=true)
+
+## Testing
+
+
+### Testcases Code
+
+![](https://github.com/bilaleme/Advanced-Software-Engineering/blob/master/Lab%20Assignment%207/Documentation/pics/jasmine.JPG?raw=true)
+
+### Testcases Result
+
+![](https://github.com/bilaleme/Advanced-Software-Engineering/blob/master/Lab%20Assignment%207/Documentation/pics/testcase.JPG?raw=true)
