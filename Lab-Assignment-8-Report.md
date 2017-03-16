@@ -9,7 +9,7 @@ The cordova vibrate plugin is used to indicate whenever the response is more neg
 
 # Mobile Deployment
 
-![](https://github.com/bilaleme/Advanced-Software-Engineering/blob/master/Lab%20Assignment%208/Documentation/Pics/7.jpg?raw=true)
+<img style="height:400px; width:auto;" src="https://github.com/bilaleme/Advanced-Software-Engineering/blob/master/Lab%20Assignment%208/Documentation/Pics/7.jpg"></img>
 
 # YSlow testing of each HTML Page
 
