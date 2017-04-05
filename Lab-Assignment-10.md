@@ -36,3 +36,6 @@
 ## Amazon AWS service URL and Screenshot
 
 ![](https://github.com/bilaleme/Advanced-Software-Engineering/blob/master/Lab%20Assignment%2010/Documentation/pics/6.JPG?raw=true)
+
+##URL
+[http://sample-env-1.3gdpmrp93j.us-west-2.elasticbeanstalk.com/](http://sample-env-1.3gdpmrp93j.us-west-2.elasticbeanstalk.com/)
